@@ -109,7 +109,7 @@ print(bhaskar.say_hi())
 
 * Built an AI-powered error prediction and root-cause analysis platform combining machine learning, time-series forecasting, and LLM-driven log intelligence, improving issue categorization accuracy by **30%**.
 * Enhanced enterprise automation with **Retrieval-Augmented Generation (RAG)** and prompt engineering, reducing support ticket volume by **40%** while improving response quality.
-* Developed and deployed scalable ML pipelines on **AWS SageMaker** using Docker, CI/CD, and MLOps best practices, while mentoring junior data scientists.
+* Developed and deployed scalable ML pipelines on **AWS SageMaker** using Docker, CI/CD, and MLOps best practices.
 
 
 
